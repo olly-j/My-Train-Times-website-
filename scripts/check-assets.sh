@@ -61,4 +61,6 @@ if git ls-files \
   exit 1
 fi
 
+python3 -I -B -S scripts/verify-tb157-layer.py
+
 echo "Assets workspace checks passed."
